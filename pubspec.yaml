@@ -1,0 +1,26 @@
+name: tu_app
+description: Una app de plantas medicinales
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
+  # Para usar imágenes locales (opcional)
+  assets:
+    - assets/images/
+  
+  # Para usar fuentes personalizadas (opcional)
+  # fonts:
+  #   - family: Quicksand
+  #     fonts:
+  #       - asset: assets/fonts/Quicksand-Regular.ttf
+  #       - asset: assets/fonts/Quicksand-Bold.ttf
+  #         weight: 700
